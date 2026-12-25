@@ -14,6 +14,10 @@ Metronome app for the M5Stack StopWatch (C152): BPM tempo set by tap or by shaki
 
 Uses the on-board speaker / codec and the BMI270 accelerometer for shake-tempo.
 
+## Screenshots
+
+<img src="screenshots/metronome.png" width="230" alt="Metronome: 120 BPM, 4/4 pattern grid">
+
 ## What is in this repo
 
 ```
