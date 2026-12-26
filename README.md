@@ -1,8 +1,8 @@
 # m5stopwatch-app-metronome — M5Stack StopWatch app
 
-**Website:** https://m5stopwatch-apps.web.app/apps/metronome · **GitHub Pages mirror:** https://stefpappas.github.io/m5stopwatch-apps-site/apps/metronome.html
+**Website:** [m5stopwatch-apps.web.app/apps/metronome](https://m5stopwatch-apps.web.app/apps/metronome) · **GitHub Pages mirror:** [stefpappas.github.io/…/apps/metronome.html](https://stefpappas.github.io/m5stopwatch-apps-site/apps/metronome.html)
 
-See all seven apps, screenshots and articles: https://m5stopwatch-apps.web.app — source of the site: https://github.com/stefpappas/m5stopwatch-apps-site
+See all seven apps, screenshots and articles: [m5stopwatch-apps.web.app](https://m5stopwatch-apps.web.app) — source of the site: [m5stopwatch-apps-site](https://github.com/stefpappas/m5stopwatch-apps-site)
 
 
 Metronome app for the M5Stack StopWatch (C152): BPM tempo set by tap or by shaking the watch, 4/4 beat indicator and an audible click synthesised in code (no sound file).
